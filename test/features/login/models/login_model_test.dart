@@ -5,12 +5,12 @@ void main() {
   group('LoginModel Tests', () {
     test('should create LoginModel with correct values', () {
       var model = LoginModel(
-        email: 'test@example.com',
-        password: 'password123',
+        email: 'a@a.com',
+        password: 'pass',
       );
 
-      expect(model.email, 'test@example.com');
-      expect(model.password, 'password123');
+      expect(model.email, 'a@a.com');
+      expect(model.password, 'pass');
     });
 
     test('should create LoginModel from JSON', () {
@@ -78,5 +78,6 @@ void main() {
       expect(model.name, '');
       expect(model.email, '');
     });
+
   });
 }

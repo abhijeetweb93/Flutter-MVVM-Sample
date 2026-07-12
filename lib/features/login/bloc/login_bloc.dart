@@ -23,7 +23,7 @@ class LoginBloc extends Bloc<LoginEvent, LoginState> {
     emit(LoginLoading());
     try{
       final  user= await _authRepository.login(email: event.email, password: event.password);
-      emit(LoginSuccess(user as UserModel));
+      emit(LoginSuccess(user));
     }catch(e){
       emit(LoginError(e.toString()));
     }

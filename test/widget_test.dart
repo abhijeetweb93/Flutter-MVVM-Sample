@@ -12,10 +12,16 @@ import 'package:testflutter/main.dart';
 
 void main() {
 
-  testWidgets("",(tester) async {
+  testWidgets("User email input",(tester) async {
     // Build our app and trigger a frame.
     await tester.pumpWidget(const MyApp());
-    tester.enterText(find.byType(TextField).first, 'test@gmail.com',);
+    tester.enterText(find.byType(TextField).first, 'a@a.com',);
+  });
+
+  testWidgets("User password input",(tester) async {
+    // Build our app and trigger a frame.
+    await tester.pumpWidget(const MyApp());
+    tester.enterText(find.byType(TextField).first, 'pass',);
   });
 
   testWidgets('Counter increments smoke test', (WidgetTester tester) async {

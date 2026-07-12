@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:testflutter/core/theme/app_theme.dart';
 import 'package:testflutter/features/home/view/home_page.dart';
-import 'package:testflutter/features/login/viewmodel/login_bloc.dart';
+import 'package:testflutter/features/login/bloc/login_bloc.dart';
 import 'package:testflutter/locator.dart';
 
 class LoginPage extends StatelessWidget {

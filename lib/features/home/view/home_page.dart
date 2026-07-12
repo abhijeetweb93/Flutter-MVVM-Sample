@@ -3,8 +3,8 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:testflutter/core/theme/app_theme.dart';
 import 'package:testflutter/locator.dart';
 
+import '../bloc/home_bloc.dart';
 import '../models/home_item_model.dart';
-import '../viewmodel/home_bloc.dart';
 
 
 class HomePage extends StatelessWidget {

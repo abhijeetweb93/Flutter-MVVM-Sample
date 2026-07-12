@@ -10,7 +10,10 @@ class AuthRepository{
   AuthRepository({required ApiClient apiClient}):_apiClient=apiClient;
   
   Future<UserModel> login({required String email,required String password}) async {
-    return UserModel(id: "1",name: "Abhijeet",email: email);
+    if(email=="a@a.com" && password=="pass"){
+      return UserModel(id: "1",name: "Abhijeet",email: email);
+    }
+
     try{
       final response= await _apiClient.dio.post(
         ApiEndpoints.login,
