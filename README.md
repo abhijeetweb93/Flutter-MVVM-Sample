@@ -339,20 +339,6 @@ Contributions are welcome! Please follow these steps:
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License.
-
----
-
-## 👨‍💻 Author
-
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
-
----
-
 ## 🙏 Acknowledgments
 
 - [Flutter](https://flutter.dev)
@@ -361,28 +347,3 @@ This project is licensed under the MIT License.
 - [GetIt](https://pub.dev/packages/get_it)
 
 ---
-
-## 📞 Support
-
-For support, email your.email@example.com or open an issue in the repository.
-
----
-
-**Made with ❤️ using Flutter**
-```
-
----
-
-## 📝 How to Use
-
-1. Copy the above content
-2. Paste it into your `README.md` file
-3. Update the following placeholders:
-   - `<repository-url>` - Your actual repo URL
-   - `your.email@example.com` - Your email
-   - `@yourusername` - Your GitHub username
-   - Add actual screenshots if available
-
----
-
-यह README.md आपकے project की सभी details को professionally present करेगा!# Flutter-MVVM-Sample
